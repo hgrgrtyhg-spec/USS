@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Dashboard | Osama Abdelkader</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            color:white;
+            font-family: sans-serif;
+        }
+
+        body {
+           background-color: white;
+            display: flex;
+        }
+
+        .img-box {
+            width: 50px;
+            height: 50px;
+            border-radius:  50%;
+            overflow: hidden;
+            border: 3px solid white;
+            flex-shrink: 0;
+
+        }
+
+        .img-box img {
+            width: 100%;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .profile h2 {
+            font-size: 20px;
+            text-transform: uppercase;
+
+        }
+
+        .menu {
+            background-color: #123;
+            width: 60px;
+            height: 100vh;
+            padding: 20px;
+            overflow: hidden;
+            transition: .5s;
+        }
+
+        .menu:hover {
+            width: 300px;
+
+        }
+
+        ul {
+            list-style: none;
+            position: relative;
+            height: 95%;
+        }
+
+        ul li a {
+            display: block;
+            text-decoration: none;
+
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            transition: .5s;
+
+        }
+
+        ul li a:hover,
+        .active,
+        .data-info .box:hover {
+            background-color: #ffffff55;
+        }
+
+        .log-out {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .log-out a {
+            background-color: #a00;
+        }
+
+        ul li a i {
+            font-size: 30px;
+        }
+
+        .content {
+
+            width: 100%;
+            margin: 10px;
+        }
+
+        .title-info {
+            background-color: #c0c7cd;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+
+        .data-info {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+
+        }
+
+        .data-info .box {
+            background-color: #123;
+            height: 150px;
+            flex-basis: 150px;
+            flex-grow: 1;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+
+        }
+
+        .data-info .box i {
+            font-size: 40px;
+        }
+
+        .data-info .box .data {
+            text-align: center;
+        }
+
+        .data-info .box .data span {
+            font-size: 30px;
+        }
+         .content b{
+           color: #123;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    
+    <div class="menu">
+        <ul>
+            <li class="profile">
+                <div class="img-box">
+                    <img src="https://png.pngtree.com/thumb_back/fh260/background/20250115/pngtree-serene-sunset-by-the-lake-image_16871066.jpg"
+                        alt="profile">
+                </div>
+                <h2>Osama Abdel_
+            <li>Kader</li>
+            </h2>
+            </li>
+            <li>
+                <a class="active" href="#">
+                    <i class="fas fa-home"></i>
+                    <p>dashboard</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-user-group"></i>
+                    <p>clients</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-table"></i>
+                    <p>products</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-chart-pie"></i>
+                    <p>charts</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-pen"></i>
+                    <p>posts</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-star"></i>
+                    <p>favorite</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <i class="fas fa-cog"></i>
+                    <p>settings</p>
+                </a>
+            </li>
+            <li class="log-out">
+                <a href="osama_U11.html">
+                    <i class="fas fa-sign-out"></i>
+                    <p>Log Out</p>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="content">
+        <div class="title-info"></div>
+        <b>Osama Abdel_Kader Abdel_Rahman (-_-) <i class="fas fa-cat"></i></b>
+
+
+        <i class="fas fa-chart-bar"></i>
+    </div>
+    <div class="data-info">
+        <div class="box">
+            <i class="fas fa-user"></i>
+            <div class="data">
+                <p>user</p>
+                <span>100</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-pen"></i>
+            <div class="data">
+                <p>posts</p>
+                <span>Hi you can not speak with me</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-table"></i>
+            <div class="data">
+                <p>products</p>
+                <span>500</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-dollar"></i>
+            <div class="data">
+                <p>revenue</p>
+                <span>$1000</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
